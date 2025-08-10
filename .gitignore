@@ -1,0 +1,8 @@
+# Ignore Mac system files
+.DS_Store
+
+# Ignore node modules if you ever use Node.js
+node_modules/
+
+# Ignore environment variables files
+.env
